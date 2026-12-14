@@ -1,0 +1,78 @@
+{
+  "notion_publication_date": "2026-12-14",
+  "release_versions": [
+    {
+      "version": 158,
+      "sha": "19739847462ae53d4c09e42706791ea4a081a4c0",
+      "version_id": "appgprj_6ae5468eccc88191ad1d6413c672392a~appgver_f4afce76e3d88191b1e3847807a464a5",
+      "deployment_id": "appgdep_6aff6f4608f08191a3851ed8efc02533",
+      "status": "succeeded",
+      "env": 7,
+      "date": "2026-11-19T21:51:11.019061+00:00"
+    },
+    {
+      "version": 157,
+      "sha": "250cdce226560bcaa22a55c0a3d18d48348bdb69",
+      "version_id": "appgprj_6ae5468eccc88191ad1d6413c672392a~appgver_991c08467e188191817d861c08b3369b",
+      "deployment_id": "appgdep_6aff6e450dec8191a40aa23090945837",
+      "status": "succeeded",
+      "env": 7,
+      "date": "2026-11-19T21:46:56.762386+00:00"
+    },
+    {
+      "version": 156,
+      "sha": "c4e9c5e9cb2439b2acb71e7cc3c916f988eb7af3",
+      "version_id": "appgprj_6ae5468eccc88191ad1d6413c672392a~appgver_344d32586cf481919833f4a32827f91f",
+      "deployment_id": "appgdep_6aff6b86c71c8191bc12907648d1ee14",
+      "status": "succeeded",
+      "env": 7,
+      "date": "2026-11-19T21:35:13.749350+00:00"
+    },
+    {
+      "version": 155,
+      "sha": "d2b641ea195a7f6af8d7c2befd5b8e034beeb288",
+      "version_id": "appgprj_6ae5468eccc88191ad1d6413c672392a~appgver_a3afdac7d02c81919ab1aa6eb48dc1c1",
+      "deployment_id": "appgdep_6aff69ff9a0c8191b2afad8734c86d65",
+      "status": "succeeded",
+      "env": 7,
+      "date": "2026-11-19T21:28:40.433024+00:00"
+    },
+    {
+      "version": 154,
+      "sha": "ff7893ea5c9d3319e08a033bed982313a1a8eb49",
+      "version_id": "appgprj_6ae5468eccc88191ad1d6413c672392a~appgver_f1a10a7a78b081919e9f97761a64fc1d",
+      "deployment_id": "appgdep_6aff6864e1508191a28a498dda2d5bb8",
+      "status": "succeeded",
+      "env": 7,
+      "date": "2026-11-19T21:21:49.739786+00:00"
+    },
+    {
+      "version": 153,
+      "sha": "d99514f94e7b02c783c3f554863d89fe1323c19d",
+      "version_id": "appgprj_6ae5468eccc88191ad1d6413c672392a~appgver_c36ce170fa788191bf9f8fb29272d0a8",
+      "deployment_id": "appgdep_6aff4c115ce481918b40400247ef5c75",
+      "status": "succeeded",
+      "env": 7,
+      "date": "2026-11-19T19:20:58.781026+00:00"
+    }
+  ],
+  "current_production_url": "https://v4ch.app",
+  "live_checks": "Sites confirmed versions 153\u2013158 succeeded. Read-only production checks returned 200 on the homepage, Wharton and Water Bottles Board. D1 was healthy and all three changed v158 JavaScript assets matched their source. The original v158 run reported verdict and Up next fixtures at 11 widths.",
+  "verified_notion_page_ids": [
+    "40cd2a3c-aa8a-812d-83f4-f3d13065be2d",
+    "40ad2a3caa8a8160afd6e082d848f7f7",
+    "40ad2a3caa8a81bd94a3ea1ddedd7cb7",
+    "40ad2a3caa8a813f823ed60828358479",
+    "40ad2a3caa8a81b391a8d5f39f92a74f",
+    "40ad2a3caa8a81e6b78cf477ecd6f6f2",
+    "410d2a3caa8a81068d70fdf63eed12ae",
+    "40ad2a3caa8a8194b850c9a43e178b6f",
+    "40ad2a3caa8a81a98d8ccbbccb04ab3b",
+    "3d4d2a3caa8a80ac9086c75c18b55141",
+    "40ad2a3caa8a81ecbb90cf90eeee520d"
+  ],
+  "verification_limits": [
+    "Physical-device native sharing",
+    "Signed-in production writes"
+  ]
+}

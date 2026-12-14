@@ -14,7 +14,7 @@ Armaan requested automatic GitHub syncing and continued Sites/Cloudflare hosting
 - Inspect the working tree and include only intended project changes. Exclude credentials, runtime data and visitor records. Run appropriate checks before committing.
 - Commit completed work and push it to `https://github.com/armaan-420/vouch.git` (`github` remote, `main`). The opt-in local `.githooks/post-commit` hook performs a normal push on main. Verify the remote SHA and retry a failed push after resolving the cause; never force-push or discard remote changes.
 - For application changes, use the Sites source helper and native save/deploy tools to publish the exact checked source, then wait for a successful deployment and perform appropriate read-only verification. Sync any helper-created final commit to GitHub too. A GitHub push alone does not deploy Sites.
-- Documentation, Git hooks and CI-only changes do not need a production redeployment. Keep Notion release notes on request only.
+- Documentation, Git hooks and CI-only changes do not need a production redeployment. Interactive production releases include the `vouch-deploy` Notion changelog and affected working-page updates after production verification.
 - These rules do not override the scheduled-review rules below. Reviews remain report-only and must not commit to main or trigger its sync hook. Use an isolated review branch for optional fixes.
 - For a new clone, inspect existing hooks before enabling `git config --local core.hooksPath .githooks`. Local edits are not auto-committed; completed tasks must explicitly commit. If publishing is unavailable, report the exact incomplete step rather than claiming it went live.
 
@@ -29,7 +29,7 @@ These rules apply to every scheduled or automated review run (code review, QA sm
 - **Fixes are optional and isolated.** If a fix is small and obviously correct, put it on a branch named `review/<YYYY-MM-DD>-<slug>` with a test, and never merge it. Otherwise, describe the fix in the report.
 - **Every finding needs evidence.** Give a severity (P0 broken/unsafe, P1 wrong for many users, P2 noticeable, P3 polish), evidence (file:line, command output, screenshot, or repro steps), and a one-line suggested fix. Cap each report at the skill's limit.
 - **Respect settled decisions.** Read `/Users/armaannathani/Documents/Wharton/Fall '26/OIDD 6140/Vouch/Codex Reviews/DECISIONS.md` before suggesting product or UX changes. Never re-propose something listed there as rejected.
-- **Release notes are not scheduled.** The Notion release-notes workflow runs only when Armaan asks. Scheduled runs must not touch `docs/release-notes-state.json`, the Notion changelog, or `Release Notes/`.
+- **Release notes are not scheduled.** The Notion release-notes workflow runs with interactive production releases and explicit release-notes requests. Scheduled runs must not touch `docs/release-notes-state.json`, the Notion changelog, or `Release Notes/`.
 
 ## Daily category creation and completion tasks
 
